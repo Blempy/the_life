@@ -4,12 +4,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#1E3A8A",
-        secondary: "#0EA5E9",
-        accent: "#22D3EE",
-        success: "#16A34A",
-        warning: "#FACC15",
-        danger: "#EF4444",
+        primary: "#00E6FF", // cyan néon
+        secondary: "#8B5CF6", // violet néon
+        accent: "#F472B6", // rose
+        success: "#34D399",
+        warning: "#FBBF24",
+        danger: "#F87171",
       },
     },
   },

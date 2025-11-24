@@ -129,12 +129,40 @@ const moduleIcons: Record<string, JSX.Element> = {
       <path d="M12 5v14" />
     </svg>
   ),
+  "pro-dev": (
+    <svg
+      className="h-4 w-4"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M3 6h18" />
+      <path d="M9 6v12" />
+      <path d="M15 6v12" />
+      <path d="M4 18h16" />
+      <path d="M12 10l2 2-2 2-2-2z" />
+    </svg>
+  ),
 };
 
 export function ModuleNav({ modules }: { modules: ModuleDefinition[] }) {
   return (
-    <nav className="sticky top-4 z-20 rounded-full border border-slate-800/80 bg-slate-950/70 px-3 py-2 backdrop-blur shadow-lg shadow-slate-950/40">
+    <nav className="sticky top-4 z-20 rounded-full border border-white/10 bg-slate-900/60 px-3 py-2 backdrop-blur shadow-2xl shadow-primary/30 ring-1 ring-white/5">
       <ul className="flex flex-wrap items-center justify-center gap-2">
+        <li>
+          <a
+            href="/"
+            className="flex items-center gap-2 rounded-full px-3 py-2 text-xs font-semibold text-slate-200 transition hover:bg-slate-800/70"
+          >
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-800 text-slate-100">
+              ⬤
+            </span>
+            <span className="hidden sm:inline">Dashboard</span>
+          </a>
+        </li>
         {modules.map(({ key, title }) => {
           const icon = moduleIcons[key] ?? (
             <div className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-800 text-xs font-bold text-slate-100">
@@ -153,6 +181,17 @@ export function ModuleNav({ modules }: { modules: ModuleDefinition[] }) {
             </li>
           );
         })}
+        <li>
+          <a
+            href="/pro-dev.html"
+            className="flex items-center gap-2 rounded-full px-3 py-2 text-xs font-semibold text-sky-200 transition hover:bg-slate-800/70"
+          >
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-sky-500/20 text-sky-200">
+              Dev
+            </span>
+            <span className="hidden sm:inline">Pro Dev (page dédiée)</span>
+          </a>
+        </li>
       </ul>
     </nav>
   );

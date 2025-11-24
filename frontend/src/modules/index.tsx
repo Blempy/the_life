@@ -5,9 +5,9 @@ import { PlanningPanel } from "./Planning/PlanningPanel";
 import { SportPanel } from "./Sport/SportPanel";
 import { NutritionPanel } from "./Nutrition/NutritionPanel";
 import { FinancePanel } from "./Finance/FinancePanel";
-import { ProBasePanel } from "./Pro/ProBasePanel";
 import { ProIndepPanel } from "./Pro/ProIndependant/ProIndepPanel";
 import { ProGrPanel } from "./Pro/ProGR/ProGrPanel";
+import { ProDevPage } from "./Pro/ProDevPage";
 
 export interface ModuleDefinition {
   key: string;
@@ -48,10 +48,10 @@ export const modules: ModuleDefinition[] = [
     Component: FinancePanel,
   },
   {
-    key: "pro",
-    title: "Pro Général",
-    description: "Objectifs, focus hebdo et opérations",
-    Component: ProBasePanel,
+    key: "pro-dev",
+    title: "Pro Dev",
+    description: "Page dédiée aux prochains devs",
+    Component: ProDevPage,
   },
   {
     key: "pro-indep",
